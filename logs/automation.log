@@ -1,0 +1,21 @@
+17:36:15.157 [main] INFO  - navigating to registration page
+17:36:16.852 [main] INFO  - Adding required fields
+17:36:17.588 [main] INFO  - clicking subscribe yes
+17:36:17.773 [main] INFO  - clicking privacy policy
+17:36:18.509 [main] INFO  - clicking continue button
+17:36:19.486 [main] INFO  - Cheking success message
+17:39:00.570 [main] INFO  - navigating to registration page
+17:39:02.703 [main] INFO  - Adding required fields
+17:39:03.522 [main] INFO  - clicking subscribe yes
+17:39:03.693 [main] INFO  - clicking privacy policy
+17:39:04.398 [main] INFO  - clicking continue button
+17:39:05.494 [main] INFO  - Cheking success message
+17:42:47.693 [main] INFO  - navigating to registration page
+17:42:49.438 [main] INFO  - Adding required fields
+17:42:50.336 [main] INFO  - clicking subscribe yes
+17:42:50.518 [main] INFO  - clicking privacy policy
+17:42:51.292 [main] INFO  - clicking continue button
+17:42:52.997 [main] INFO  - Cheking success message
+18:18:22.145 [main] INFO  - User navigating to login page
+18:18:23.549 [main] INFO  - User enters valid email and password
+18:18:25.264 [main] INFO  - validating successful login
